@@ -1,0 +1,6 @@
+name = "bangla-voice-studio"
+compatibility_date = "2026-12-01"
+
+# Static website assets — index.html, WAV, icons সব এখান থেকে সার্ভ হবে
+[assets]
+directory = "."
