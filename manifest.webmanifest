@@ -1,0 +1,19 @@
+{
+  "name": "বাংলা ভয়েস স্টুডিও — আবেগসহ ফ্রি TTS",
+  "short_name": "বাংলা ভয়েস",
+  "description": "বাংলায় আবেগসহ AI ভয়েস তৈরি করুন — ৮টি ইমোশন, ইন্টেনসিটি কন্ট্রোল, MP3 ডাউনলোড। অডিও থেকে SRT/JSON সাবটাইটেলও পাওয়া যায়।",
+  "lang": "bn",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fafafa",
+  "theme_color": "#6d28d9",
+  "categories": ["utilities", "productivity", "music"],
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

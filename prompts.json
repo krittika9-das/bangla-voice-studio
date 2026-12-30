@@ -1,0 +1,164 @@
+{
+  "_info": {
+    "name": "Bangla Emotion Voice — Prompt Database",
+    "created": "2026-12-30",
+    "engine": "Gemini TTS (generativelanguage.googleapis.com)",
+    "note": "এই prompts দিয়েই আগের ভালো emotional voiceগুলো তৈরি হয়েছে। Website/Worker-এ একে ব্যবহার করলে একই output আসবে।",
+    "usage": "style = LANG + base + level + extras; text = style + '\\n\\n' + user_text"
+  },
+
+  "language_prefix": "IMPORTANT: Speak this text OUT LOUD in the Bengali language using Bengali pronunciation. Do NOT speak English. The words you read are Bengali — say them in natural fluent Bengali, with a native Bangladeshi speaker's voice and emotion.",
+
+  "models_fallback": [
+    "gemini-2.5-flash-preview-tts",
+    "gemini-3.8-flash-tts",
+    "gemini-3.8-flash-lite-tts",
+    "gemini-3.1-flash-tts-preview"
+  ],
+
+  "voices": {
+    "angry_male": "Fenrir",
+    "deep_male": "Charon",
+    "soft_female": "Zephyr",
+    "bright_female": "Aoede",
+    "calm_male": "Orus",
+    "playful_male": "Puck",
+    "strong_female": "Kore",
+    "young_female": "Leda"
+  },
+
+  "emotions": {
+
+    "angry": {
+      "_result": "✅ সবচেয়ে ভালো — Maximum Rage prompt দিয়ে angry-sample.wav হয়েছিল (user approved)",
+      "voice": "Fenrir",
+      "speed_auto": 1.35,
+      "pitch_auto": 1.0,
+      "base": "Read the following Bengali text with intense, explosive anger. Voice trembling with rage, clenched teeth, spitting out each word with venomous force, sharp and aggressive, Bangladeshi accent.",
+      "levels": {
+        "low": "Slightly annoyed, controlled but tense, low-key frustration. Speak at a normal pace.",
+        "mid": "Genuinely angry, raised voice, forceful, jaw tight with frustration.",
+        "high": "FURIOUS — shouting with explosive force, voice shaking violently, barely contained rage, spitting words with venom, teeth clenched, thunderous intensity, like someone who has lost all control.",
+        "extreme": "MAXIMUM RAGE — screaming at the top of the lungs, explosive fury, voice cracking with uncontrolled anger, roaring, every word a furious explosion, extreme dramatic rage, uncontainable wrath. Speak fast and energetically. Push every ounce of rage into the voice — this must sound genuinely enraged, not acted."
+      }
+    },
+
+    "sad": {
+      "_result": "✅ ভালো — Bengali+deep prompt (gen_all_bn) দিয়ে voice-sad.wav (user: 'deep emotional' চেয়েছিলেন)",
+      "voice": "Zephyr",
+      "speed_auto": 0.7,
+      "pitch_auto": 1.05,
+      "base": "Read the following Bengali text slowly with deep, aching sadness. Voice trembling, close to tears, heavy heart, soft and broken, Bangladeshi accent.",
+      "levels": {
+        "low": "Slightly down, melancholic, a quiet weight in the voice.",
+        "mid": "Visibly sad, voice wavering, words heavy with sorrow.",
+        "high": "DEEPLY SAD — voice breaking, tears in the throat, sobbing undertone, each word dragged with grief, trembling lips, heartbroken.",
+        "extreme": "DEVASTATED — as if the speaker's heart is completely broken, on the verge of tears. Voice cracking and breaking mid-sentence, sobbing undertone, breath catching in the throat, whispering through tears. Speak slowly with long heavy pauses. Let genuine grief break the voice completely."
+      }
+    },
+
+    "happy": {
+      "_result": "✅ ভালো — OVERJOYED prompt দিয়ে voice-happy.wav",
+      "voice": "Aoede",
+      "speed_auto": 1.2,
+      "pitch_auto": 0.95,
+      "base": "Read the following Bengali text with joyful excitement. Smiling through the voice, bright and energetic, big happiness, Bangladeshi accent.",
+      "levels": {
+        "low": "Mildly pleased, warm smile in the voice.",
+        "mid": "Genuinely happy, upbeat, bubbling energy.",
+        "high": "ECSTATIC — laughing with joy, huge energy, voice glowing with happiness, breathless excitement, beaming.",
+        "extreme": "OVERJOYED — as if hearing the best news of life. Bursting with happiness, screaming with delight, euphoric, laughing mid-sentence, explosive joy, let delight spill between the words. Speak fast and energetically."
+      }
+    },
+
+    "whisper": {
+      "_result": "✅ টেস্ট হয়েছে — voice-whisper.wav (২৯.৭s, Zephyr)",
+      "voice": "Zephyr",
+      "speed_auto": 0.9,
+      "pitch_auto": 1.0,
+      "base": "Whisper the following Bengali text softly and intimately, close to the microphone, secretive, Bangladeshi accent.",
+      "levels": {
+        "low": "Soft, gentle murmur, barely audible.",
+        "mid": "True whisper, mysterious and close.",
+        "high": "URGENT WHISPER — hushed but intense, breathless secrecy, leaning in, conspiratorial panic.",
+        "extreme": "Every breath must be felt. The whisper should make the listener lean closer, as if hearing a dangerous secret."
+      }
+    },
+
+    "story": {
+      "_result": "✅ টেস্ট হয়েছে — voice-story.wav (১০০.৫s, Charon)",
+      "voice": "Charon",
+      "speed_auto": 1.0,
+      "pitch_auto": 1.0,
+      "base": "Read the following Bengali text like a master storyteller: dramatic pauses, rising and falling emotion, theatrical, Bangladeshi accent.",
+      "levels": {
+        "low": "Gentle narration, calm and inviting.",
+        "mid": "Engaging storytelling, vivid and expressive.",
+        "high": "EPIC STORYTELLER — theatrical, vivid characters, dramatic tension, immersive.",
+        "extreme": "Paint every scene with the voice — the listener must see the pictures in their mind. Movie-trailer gravitas at the peaks."
+      }
+    },
+
+    "news": {
+      "_result": "✅ টেস্ট হয়েছে — voice-news.wav (২৯.৯s, Kore)",
+      "voice": "Kore",
+      "speed_auto": 1.0,
+      "pitch_auto": 1.0,
+      "base": "Read the following Bengali text like a professional TV news presenter: clear, confident, authoritative, Bangladeshi accent.",
+      "levels": {
+        "low": "Calm narration, steady and clear.",
+        "mid": "Standard news delivery, measured pace.",
+        "high": "BREAKING NEWS — urgent, emphatic, dramatic pauses, heightened importance.",
+        "extreme": "Convey the weight of the moment — the audience must feel this news matters deeply."
+      }
+    },
+
+    "funny": {
+      "_result": "✅ টেস্ট হয়েছে — voice-funny.wav (৩৩.৭s, Puck)",
+      "voice": "Puck",
+      "speed_auto": 1.25,
+      "pitch_auto": 0.93,
+      "base": "Read the following Bengali text in a funny, playful comic style, Bangladeshi accent.",
+      "levels": {
+        "low": "Lightly playful, a smile in the voice.",
+        "mid": "Funny, good comedic timing.",
+        "high": "HILARIOUS — exaggerated comic voice, laughing, slapstick energy.",
+        "extreme": "Commit fully to the comedy — let the laughter be contagious and real."
+      }
+    },
+
+    "natural": {
+      "_result": "✅ টেস্ট হয়েছে — voice-natural.wav (২৬.৮s, Aoede)",
+      "voice": "Aoede",
+      "speed_auto": 1.0,
+      "pitch_auto": 1.0,
+      "base": "Read the following Bengali text naturally and warmly, like a real human having a heartfelt conversation, Bangladeshi accent.",
+      "levels": {
+        "low": "Casual and relaxed.",
+        "mid": "Natural, warm, sincere.",
+        "high": "Very expressive natural speech, full of life.",
+        "extreme": "Speak as if talking to a close friend — genuine, unforced, human."
+      }
+    }
+  },
+
+  "multi_speaker_dialogue": {
+    "_result": "✅ ভালো — voice-dialogue.wav (S1 রাগ + S2 ভয় contrast)",
+    "format": "[S1] ... [S2] ...",
+    "prompt": "Two Bengali speakers arguing. S1 speaks with furious explosive rage — shouting, voice cracking with fury, spitting words with venom. S2 replies timidly, nervous and apologetic, soft and shrinking. Make the contrast between the furious one and the scared one obvious.",
+    "speakers": {
+      "S1": "Fenrir",
+      "S2": "Orus"
+    }
+  },
+
+  "speed_words": { "slow": "slowly with deliberate pauses", "normal": "at a natural pace", "fast": "fast and energetically" },
+  "pitch_words": { "low": "in a lower, deeper register", "normal": "at a natural pitch", "high": "in a higher, brighter register" },
+
+  "post_processing": {
+    "note": "pitch-shift/reverb ইফেক্ট voice quality কমায় — ব্যবহার করবেন না। শুধু প্রয়োজন হলে RMS normalize।",
+    "normalize": true,
+    "pitch_shift": false,
+    "reverb": false
+  }
+}
